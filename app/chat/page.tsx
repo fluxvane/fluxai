@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 import React, {
   forwardRef,
   useCallback,
@@ -24,7 +26,6 @@ import {
 import {
   SendOutlined,
   StopOutlined,
-  AutoAwesome,
   ContentCopyOutlined,
   RefreshOutlined,
   CheckOutlined,
@@ -447,22 +448,8 @@ function EmptyHero({
         py: { xs: 6, md: 10 },
       }}
     >
-      <Box sx={{ animation: "flux-fade-up 0.4s var(--ease-out) both" }}>
-        <Box
-          sx={{
-            width: 56,
-            height: 56,
-            borderRadius: 2.5,
-            background: "var(--gradient-brand)",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            boxShadow: "0 8px 24px rgba(118,185,0,0.35)",
-            mb: 3,
-          }}
-        >
-          <AutoAwesome sx={{ color: "#0c1006", fontSize: 28 }} />
-        </Box>
+      <Box sx={{ animation: "flux-fade-up 0.4s var(--ease-out) both", mb: 3 }}>
+        <Image src="/logo.svg" width={56} height={56} alt="" />
       </Box>
       <Box
         sx={{
@@ -635,19 +622,11 @@ const MessageBubble = React.memo(function MessageBubble({
       }}
     >
       <Avatar
-        sx={{
-          width: 30,
-          height: 30,
-          fontSize: 13,
-          fontWeight: 700,
-          flexShrink: 0,
-          mt: 0.5,
-          background: "var(--gradient-brand)",
-          color: "#0c1006",
-        }}
-      >
-        <AutoAwesome sx={{ fontSize: 16 }} />
-      </Avatar>
+        variant="square"
+        src="/logo.svg"
+        alt=""
+        sx={{ width: 30, height: 30, flexShrink: 0, mt: 0.5 }}
+      />
 
       <Box sx={{ flex: 1, minWidth: 0 }}>
         <Stack

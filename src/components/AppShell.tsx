@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
+import Image from "next/image";
 import {
   AppBar,
   Toolbar,
@@ -23,7 +24,6 @@ import {
   useTheme,
 } from "@mui/material";
 import {
-  AutoAwesome,
   SettingsOutlined,
   LogoutOutlined,
   Menu as MenuIcon,
@@ -156,20 +156,7 @@ export default function AppShell({ children, rightSlot }: AppShellProps) {
             aria-label="Flux AI home"
             sx={{ textDecoration: "none", color: "inherit", borderRadius: 1 }}
           >
-            <Box
-              sx={{
-                width: 32,
-                height: 32,
-                borderRadius: "10px",
-                background: "var(--gradient-brand)",
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                boxShadow: "0 2px 10px rgba(118,185,0,0.4)",
-              }}
-            >
-              <AutoAwesome sx={{ color: "#0c1006", fontSize: 18 }} />
-            </Box>
+            <Image src="/logo.svg" width={32} height={32} alt="" />
             <DisplayHeading
               component="span"
               sx={{

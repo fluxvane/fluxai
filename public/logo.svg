@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" role="img" aria-label="Flux AI">
+  <rect width="128" height="128" rx="30" fill="#071b29"/>
+  <g transform="translate(8 8) scale(.875)">
+  <path fill="#38edac" d="M64 6L80 45L64 64L45 48Z"/>
+  <path fill="#11b998" d="M6 64L45 48L64 64L48 83Z"/>
+  <path fill="#0b8796" d="M64 122L48 83L64 64L83 80Z"/>
+  <path fill="#2bd4e7" d="M122 64L83 80L64 64L80 45Z"/>
+  <path fill="#77ffbf" d="M99 10L105 24L119 30L105 36L99 50L93 36L79 30L93 24Z"/>
+  </g>
+</svg>
